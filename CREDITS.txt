@@ -1,0 +1,15 @@
+3D model of the piano: built for this page (source in src/). It carries no maker's name.
+Light in the reflections: "studio_small_09" by Poly Haven, CC0 (https://polyhaven.com/a/studio_small_09)
+three.js - MIT licence (https://threejs.org)
+Lenis 1.3.32 - MIT licence
+Fonts: Besley, Source Sans 3 - SIL Open Font License (Google Fonts)
+
+No longer shown on the page, still kept in img/:
+Photos under the free Unsplash License (https://unsplash.com/license). They were stand-ins, not the shop's own work.
+img/hammers.jpg  1133x1700  @juansisinni  https://unsplash.com/photos/9BqRbvSRWkk
+img/strings.jpg  1600x1067  @stevenvanelk  https://unsplash.com/photos/UYQcJG1TbiA
+img/inside.jpg  1273x1700  @ahmedalghabban89  https://unsplash.com/photos/vY-ZsuZP_XU
+img/pins.jpg  1600x1600  @andrew_bright  https://unsplash.com/photos/5uWxPjGyu7s
+img/cat.jpg  1133x1700  @raymondpetrik  https://unsplash.com/photos/MXYMrjFVkmE
+img/room.jpg  1133x1700  @jipy32  https://unsplash.com/photos/7l3ruHHQlcI
+img/upright.jpg  1600x1067  @ndailey1  https://unsplash.com/photos/84Vx1BVpNKQ

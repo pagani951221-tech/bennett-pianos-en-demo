@@ -1,0 +1,26 @@
+# only what the page loads is in this repository
+src/
+shots/
+core.css
+core.js
+img/cat-m.jpg
+img/cat.jpg
+img/hammers-m.jpg
+img/hammers.jpg
+img/inside-m.jpg
+img/inside.jpg
+img/pins-m.jpg
+img/pins.jpg
+img/room.jpg
+img/still-action-0.jpg
+img/still-action-m.jpg
+img/still-action.jpg
+img/still-keys-m.jpg
+img/still-keys.jpg
+img/still-pins-m.jpg
+img/still-pins.jpg
+img/strings.jpg
+img/upright.jpg
+perf.js
+piano.js
+viewer.js

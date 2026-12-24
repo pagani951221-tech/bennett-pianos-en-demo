@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-NZ" class="no3d">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bennett Pianos, tuning and repairs, Bay of Plenty · Unofficial concept</title>
+<meta name="description" content="Unofficial design concept for Bennett Pianos: piano tuning, regulation and repairs across the greater Bay of Plenty since the early 1980s.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#EEF0EC">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&window.WebGL2RenderingContext)document.documentElement.classList.remove('no3d')</script>
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>setTimeout(()=>{const f=document.getElementById('gf');if(f&&!f.sheet){const n=f.cloneNode();n.media='print';n.onload=()=>n.media='all';f.replaceWith(n)}},1200)</script><link id="gf" href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261223fr6u">
+</head>
+<body>
+<a class="skip" href="#about">Skip to details</a>
+<header class="top">
+  <a class="brand" href="#top">Bennett Pianos<small class="uc">Unofficial concept</small></a>
+  <nav aria-label="Main"><a href="#about">About us</a><a href="#ring">Phone numbers</a></nav>
+  <a class="btn" href="#write">Write to us</a>
+</header>
+<main>
+<section class="show" id="top" aria-label="Inside a piano">
+  <div class="pin">
+    <picture class="still s0 on" style="--x:-0.05;--y:0.125;--xm:0;--ym:0.095"><source media="(max-aspect-ratio:95/100)" srcset="img/s0m.webp?v=b"><img src="img/s0.webp?v=b" alt="" fetchpriority="high"></picture>
+    <picture class="still s1" style="--x:0.09;--y:0.285;--xm:0;--ym:-0.12"><source media="(max-aspect-ratio:95/100)" srcset="img/s1m.webp?v=b"><img src="img/s1.webp?v=b" alt="" loading="lazy" fetchpriority="low"></picture>
+    <picture class="still s2" style="--x:0.04;--y:0.125;--xm:0.02;--ym:-0.1"><source media="(max-aspect-ratio:95/100)" srcset="img/s2m.webp?v=b"><img src="img/s2.webp?v=b" alt="" loading="lazy" fetchpriority="low"></picture>
+    <picture class="still s3" style="--x:0.125;--y:-0.015;--xm:0.06;--ym:-0.13"><source media="(max-aspect-ratio:95/100)" srcset="img/s3m.webp?v=b"><img src="img/s3.webp?v=b" alt="" loading="lazy" fetchpriority="low"></picture>
+    <picture class="still s4" style="--x:0.2;--y:0;--xm:0;--ym:-0.2"><source media="(max-aspect-ratio:95/100)" srcset="img/s4m.webp?v=b"><img src="img/s4.webp?v=b" alt="" loading="lazy" fetchpriority="low"></picture>
+    <picture class="still s5" style="--x:0.21;--y:0.125;--xm:0.06;--ym:-0.1"><source media="(max-aspect-ratio:95/100)" srcset="img/s5m.webp?v=b"><img src="img/s5.webp?v=b" alt="" loading="lazy" fetchpriority="low"></picture>
+    <canvas id="stage" role="img" aria-label="The inside of a grand piano. The keys can be played."></canvas>
+    <ol class="caps">
+      <li class="c0 on"><h1>Piano tuning and repairs in the Bay of Plenty</h1>
+        <div class="acts"><p>Play a few keys. <br>One note is out of tune.</p><button class="txt" type="button" id="hear">Hear the one that is out</button></div></li>
+      <li class="c1" style="--im:url(img/s1.webp?v=b)"><h2>Tuning</h2><p>Age, use and the air in the room pull every piano out of tune, a little at a time. This note has three strings and they no longer agree.</p>
+        <div class="ctl"><label for="turn">Turn the pin</label><p class="state" id="pitch" aria-live="polite">Flat</p><input type="range" id="turn" min="-30" max="14" step="1" value="-22" aria-describedby="pitch"></div></li>
+      <li class="c2" style="--im:url(img/s2.webp?v=b)"><h2>Regulation</h2><p>Wear, heat and damp put 88 hammers out of line, and the piano gets harder to play. We set the whole row again.</p></li>
+      <li class="c3" style="--im:url(img/s3.webp?v=b)"><h2>One note</h2><p>Press slowly. The hammer lets go just before the string, strikes on its own, and is caught on the way back.</p>
+        <div class="ctl"><label for="press">Press the key</label><input type="range" id="press" min="0" max="100" step="1" value="0"></div></li>
+      <li class="c4" style="--im:url(img/s4.webp?v=b)"><h2>What is it doing?</h2>
+        <div class="sym" id="sym" role="group" aria-label="What is the piano doing?"><button type="button" aria-pressed="false">Out of tune</button><button type="button" aria-pressed="false">A key sticks</button><button type="button" aria-pressed="false">A note keeps sounding</button><button type="button" aria-pressed="false">It feels heavy</button></div>
+        <p id="why" aria-live="polite">Pick one and we show you where it happens.</p></li>
+      <li class="c5" style="--im:url(img/s5.webp?v=b)"><h2>Ready to play</h2><p>Two generations of our family have done this since the early 1980s.</p><a class="btn" href="#write">Ask about your piano</a></li>
+    </ol>
+  </div>
+</section>
+<section class="about" id="about">
+  <h2>Stephen, Alan and Owen Bennett</h2>
+  <div><p>We have tuned and repaired literally thousands of pianos across the greater Bay of Plenty. All three of us are ARPT qualified, and Registered Piano Tuners &amp; Technicians of the PTTGNZ and APTTA. Those qualifications are recognised throughout Australia and New Zealand.</p>
+  <p class="rate"><a href="https://www.google.com/maps/search/Bennett+Pianos+Tauranga" target="_blank" rel="noopener">5.0 from 16 reviews on Google</a></p></div>
+</section>
+<section class="ring" id="ring">
+  <h2>Ring any of us</h2>
+  <ul><li><a href="tel:+64299968616"><span>Stephen</span><b>029 996 8616</b></a></li><li><a href="tel:+64223980046"><span>Alan</span><b>022 398 0046</b></a></li><li><a href="tel:+64275914992"><span>Owen</span><b>027 591 4992</b></a></li></ul>
+</section>
+<section class="write" id="write">
+  <h2>Or tell us about the piano</h2>
+  <form id="form">
+    <fieldset><legend>Type of piano</legend><label><input type="radio" name="kind" value="Upright" checked><span>Upright</span></label><label><input type="radio" name="kind" value="Grand"><span>Grand</span></label><label><input type="radio" name="kind" value="Not sure"><span>Not sure</span></label></fieldset>
+    <label>Town or suburb<input id="town" autocomplete="address-level2" autocapitalize="words" enterkeyhint="next" maxlength="60"></label>
+    <label>Last tuned<select id="last"><option>Within a year</option><option>A few years ago</option><option>More than five years ago</option><option>Don’t know</option></select></label>
+    <label class="wide">What is it doing?<textarea id="what" rows="3" maxlength="800"></textarea></label>
+    <div class="wide send"><button class="btn" type="submit">Write the email</button><p id="note" aria-live="polite">Opens in your email app, addressed to <a href="mailto:enquiries@bennettpianos.co.nz">enquiries@bennettpianos.co.nz</a>.</p></div>
+  </form>
+</section>
+</main>
+<footer><p><strong>Unofficial design concept for Bennett Pianos. This is not their website.</strong> Business details are from bennettpianos.co.nz and Google Maps, read 22 December 2026. The piano is a 3D model made for this page. Made by <a href="https://heipisinging.com/en">heipisinging.com</a></p></footer>
+<div class="bar" id="bar"><button type="button" id="barb" aria-expanded="false" aria-controls="barl">Ring us</button><ul id="barl" hidden><li><a href="tel:+64299968616">Stephen<b>029 996 8616</b></a></li><li><a href="tel:+64223980046">Alan<b>022 398 0046</b></a></li><li><a href="tel:+64275914992">Owen<b>027 591 4992</b></a></li></ul></div>
+<script src="lenis.min.js" defer></script><script src="smooth.js" defer></script><script src="site.js?v=20261223f" defer></script><script src="scene.js?v=20261223f" defer></script>
+</body>
+</html>
