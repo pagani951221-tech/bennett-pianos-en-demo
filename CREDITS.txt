@@ -13,3 +13,12 @@ img/pins.jpg  1600x1600  @andrew_bright  https://unsplash.com/photos/5uWxPjGyu7s
 img/cat.jpg  1133x1700  @raymondpetrik  https://unsplash.com/photos/MXYMrjFVkmE
 img/room.jpg  1133x1700  @jipy32  https://unsplash.com/photos/7l3ruHHQlcI
 img/upright.jpg  1600x1067  @ndailey1  https://unsplash.com/photos/84Vx1BVpNKQ
+
+Photo version (s-photo.html), photographs in ph/: Unsplash, Unsplash License (https://unsplash.com/license), downloaded 2026-12-25
+wall   / https://unsplash.com/photos/Xr9rHbY43Po
+frame  / https://unsplash.com/photos/oHDG2N_fxkw
+felt   / https://unsplash.com/photos/9BqRbvSRWkk
+action / https://unsplash.com/photos/v3l8kTbPhzA
+open   / https://unsplash.com/photos/P__usa5XHbU
+hands  / https://unsplash.com/photos/eAYO8vKNeFQ
+They are cropped; plain backgrounds are widened, and some subjects are also used as a cut-out in front of the words. No AI-generated images.
