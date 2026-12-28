@@ -1,8 +1,8 @@
 // The page without the 3D: form, phone bar, header, and the four things a piano can be doing.
 (()=>{const $=s=>document.querySelector(s),root=document.documentElement;
-const WHY={'Out of tune':'The strings have slipped a little. Tuning brings each one back, and regular visits keep it there.','A key sticks':'A key that stays down is often a tight fit in its cloth or wood. It usually needs easing, not replacing.','A note keeps sounding':'The damper should drop back on the string when you let go. This one stays up.','It feels heavy':'Too much friction makes every key slower to go down and slower to come back. Regulation sets the touch again.'};
+
 let pick='';const what=$('#what');
-$('#sym').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('#sym').children)x.setAttribute('aria-pressed',x==b);const t=b.textContent;$('#why').textContent=WHY[t];
+$('#sym').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('#sym').children)x.setAttribute('aria-pressed',x==b);const t=b.textContent;
   // only replace our own words, never what somebody typed
   if(!what.value.trim()||what.value.trim()==pick)what.value=t;pick=t;dispatchEvent(new CustomEvent('symptom',{detail:t}))});
 $('#form').addEventListener('submit',e=>{e.preventDefault();const kind=$('[name=kind]:checked').value,v=s=>$(s).value.trim();
@@ -108,7 +108,8 @@ const PV = {
     }
     busy = false;
   }
-  const span = () => show.offsetHeight - innerHeight, at = () => round(min(1, max(0, (scrollY - show.offsetTop) / span())) * N);
+  // with a wall after the pictures (.up) the last picture stays one screen longer, for the wall to come up over it
+  const span = () => show.offsetHeight - innerHeight * (show.classList.contains('up') ? 2 : 1), at = () => round(min(1, max(0, (scrollY - show.offsetTop) / span())) * N);
   // a button goes straight to its picture; the scroll position follows without playing the ones in between
   const jump = i => {
     hold = show.offsetTop + span() * i / N; clearTimeout(ht); ht = setTimeout(() => { hold = null; }, 1800);
@@ -130,6 +131,7 @@ const PV = {
   // the first time such layers are drawn costs a hitch: draw the middle of one change once, almost transparent, right after loading
   addEventListener('load', async () => {
     for (const s of SC) await ready(s);
+    $$('.wk img').forEach(i => { if (i.offsetParent) i.loading = 'eager'; });   // not the wall for the other orientation
     if (RM || busy || cur) return;
     const { box, A } = prep(SC[0], SC[1]);
     box.style.opacity = .004;
